@@ -1,0 +1,4 @@
+window.EXAMS=window.EXAMS||{};
+window.X={T:(n,q,a,e)=>({n,s:'G',t:'tf',q,a,e}),R:(n,q,o,a,e)=>({n,s:'R',t:'sc',q,o,a,e}),H:(n,q,o,a,e,t)=>({n,s:'H',t:t||'sc',q,o,a,e}),C:(n,q,e)=>({n,s:'C',t:'ct',pts:40,q,e:e||'Pro richtig ergänztem Wort 1 Punkt (40 Lücken = 40 Punkte).'}),
+ secs:{G:'Aufgabe 1 · Grafikverständnis',R:'Aufgabe 2 · Relativpronomen',C:'Aufgabe 3 · C-Test',H:'Aufgabe 4 · Hörverstehen'},
+ intro:{G:'Beurteilen Sie folgende Aussagen zur Grafik als wahr oder falsch.',R:'Ergänzen Sie die Lücken durch ein Relativpronomen, indem Sie die richtige Form ankreuzen.',C:'Ergänzen Sie jeweils die fehlenden Buchstaben, um ein vollständiges Wort zu bilden. Achten Sie bei Ergänzung von Wortendungen auf die grammatikalische Anpassung.\nBeispiel: D[er] Zug na[ch] Berlin i[st] heute ga[nz] pünktlich abgef[ahren].',H:'Dieser Hörtext dient der Beantwortung der folgenden Multiple-Choice-Fragen.'}};
